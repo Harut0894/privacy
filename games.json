@@ -44,24 +44,24 @@
    }
   },
   {
-   "id": "gravito",
-   "pkg": "com.apakix.gravito",
-   "name": "Gravito",
+   "id": "englishai",
+   "pkg": "com.englishai.start16",
+   "name": "English AI",
    "status": "soon",
-   "color": "#A970FF",
-   "icon": "",
+   "color": "#7A6CFF",
+   "icon": "https://harut0894.github.io/privacy/english-ai.png",
    "desc": {
-    "en": "Tilt puzzle: swipe to group the balls by colour",
-    "ru": "Головоломка с наклоном: смахивай и собирай шарики по цветам",
-    "es": "Puzle de inclinación: desliza y agrupa bolas por color",
-    "pt": "Quebra-cabeça de inclinação: agrupe as bolas por cor",
-    "hy": "Թեքման գլուխկոտրուկ՝ սահեցրու և խմբավորիր գնդիկները ըստ գույնի",
-    "tr": "Eğme bulmaca: kaydır, topları renge göre topla",
-    "id": "Puzzle miring: geser, kelompokkan bola sesuai warna",
-    "de": "Kipp-Puzzle: wischen und Kugeln nach Farbe sammeln",
-    "fr": "Puzzle d'inclinaison : glisse et regroupe les billes",
-    "it": "Puzzle a inclinazione: scorri e raggruppa le palline",
-    "pl": "Puzzle z przechylaniem: przesuwaj i grupuj kulki"
+    "en": "Learn English with AI: short lessons from zero to B2",
+    "ru": "Английский с ИИ: короткие уроки с нуля до B2",
+    "es": "Aprende inglés con IA: lecciones cortas desde cero hasta B2",
+    "pt": "Aprenda inglês com IA: lições curtas do zero ao B2",
+    "hy": "Անգլերեն ԱԲ-ի հետ՝ կարճ դասեր զրոյից մինչև B2",
+    "tr": "Yapay zekâ ile İngilizce: sıfırdan B2'ye kısa dersler",
+    "id": "Belajar bahasa Inggris dengan AI: pelajaran singkat dari nol hingga B2",
+    "de": "Englisch mit KI: kurze Lektionen von null bis B2",
+    "fr": "L'anglais avec l'IA : leçons courtes de zéro à B2",
+    "it": "Inglese con l'IA: lezioni brevi da zero a B2",
+    "pl": "Angielski z AI: krótkie lekcje od zera do B2"
    }
   }
  ]
